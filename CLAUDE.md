@@ -1,0 +1,18 @@
+# Reglas para documentos académicos CENTRUM PUCP (MIA / ProLab)
+
+Fuente: `CENTRUM_Manual_basico_de_estilo.pdf` (APA CENTRUM). Aplicar siempre a TAF y tesis.
+
+## Formato
+- A4, márgenes 2.54 cm, Times New Roman 12, interlineado doble, sin espacio antes/después de párrafos.
+- Número de página arriba a la derecha. Portada cuenta pero no se muestra; luego "ii" (romano); desde el capítulo 1, arábigo.
+- Cada encabezado de nivel 1 empieza en página nueva. Niveles 1 (centrado, negrita), 2 (izquierda, negrita), 3 (izquierda, negrita cursiva). Nunca un solo subtítulo bajo un nivel.
+- Orden TAF: portada, Resumen Ejecutivo (sin Abstract; Abstract solo en tesis), Tabla de Contenidos, Lista de Tablas, Lista de Figuras, capítulos, Referencias, Apéndices.
+- Portada TAF: PUCP / Escuela de Posgrado / logo / título / CURSO / PRESENTADO POR / PROFESOR / Surco, mes año.
+- Párrafos con sangría y mínimo cuatro oraciones; lenguaje formal, sin primera persona; sin negritas salvo títulos; números menores a 10 en letras.
+
+## Tablas y figuras
+- Solo existen "Tabla" y "Figura". Número en negrita (Tabla 1), sin cursiva, a la izquierda; título debajo en cursiva, sin negrita.
+- Tablas: solo líneas horizontales, sin negritas ni sombreado, TNR 9-12. No cortar entre páginas (si es inevitable, repetir encabezado).
+- Debajo: "Nota." (cursiva) y luego la fuente: "Adaptado de Título, por Autor, año (url)" o "Tomado de ...". NUNCA escribir "Elaboración propia": si es propia, no lleva nota de fuente.
+- Toda tabla/figura se cita en el texto (ver Tabla 8) y va en las listas, incluidas las de apéndices; las fuentes citadas van en Referencias.
+- Apéndices: "Apéndice A: Título" centrado y en negrita, cada uno en página nueva, con llamado en el texto (ver Apéndice A). Tablas y figuras con la letra: Tabla A1, Figura B2.
