@@ -24,3 +24,8 @@ Fuente: `CENTRUM_Manual_basico_de_estilo.pdf` (APA CENTRUM). Aplicar siempre a T
 - Seguir EXACTAMENTE los títulos de capítulos y subtítulos del modelo ProLab/MindSchool; no inventar subtítulos (no hay 3.4 ni tablas de componentes en 4.1). Cap. II incluye Cinco Fuerzas de Porter; 3.2 Mapa de Experiencia con Momentos Positivos / Negativos / Momento de Mayor Dolor; 4.1 = Lienzo 6x6, Costo vs. Impacto, construcción iterativa, iteraciones.
 - Lienzos, figuras y casi todas las tablas van en Apéndices, con llamado en el cuerpo: «El detalle de «X» se presenta en el Apéndice N.»
 - Los lienzos e imágenes que el grupo ya entregó (pptx de Kutipuy, blanco de relevancia, meta usuario) NO se modifican; solo se crean los que faltan (dos dimensiones, mapa de experiencia, 6x6, costo-impacto) con el formato de Lienzos_-_Consultora_de_empresas.pptx.
+
+## Apéndices permitidos (modelo MIA Pacarán Trail Fest) y reglas de no invención
+- Solo existen estos apéndices: A Lienzo Dos Dimensiones; B Perfil de Usuario (meta usuario y entrevistas); C Mapa de Experiencia; D Lienzo 6x6; E Matriz de Costo e Impacto; F Lienzo Blanco de Relevancia; G Lienzo de Propuesta de Valor; H Evolución del Prototipo; I Lienzo del Modelo de Negocio; J Supuestos y Sensibilidad Financiera. No crear otros.
+- Cap. I lleva en el cuerpo la maqueta del problema (Figura 1, diapositiva 2 del grupo). 4.2 Desarrollo de la Narrativa = Design Thinking con subtítulos 4.2.1 Empatizar, 4.2.2 Definir, 4.2.3 Idear, 4.2.4 Prototipar, 4.2.5 Evaluar (el Lienzo Blanco de Relevancia se cita en 4.2.5).
+- En MIA no se formulan hipótesis. No agregar secciones, tablas ni subtítulos que no estén en los modelos MIA/ProLab.
