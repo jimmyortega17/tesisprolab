@@ -11,7 +11,7 @@ Fuente: `CENTRUM_Manual_basico_de_estilo.pdf` (APA CENTRUM). Aplicar siempre a T
 - Párrafos con sangría y mínimo cuatro oraciones; lenguaje formal, sin primera persona; sin negritas salvo títulos; números menores a 10 en letras.
 
 ## Tablas y figuras
-- Solo existen "Tabla" y "Figura". Número en negrita (Tabla 1), sin cursiva, a la izquierda; título debajo en cursiva, sin negrita.
+- Solo existen "Tabla" y "Figura". Número en negrita (Tabla 1), sin cursiva, a la izquierda; título debajo en cursiva, sin negrita y en Mayúsculas y Minúsculas (cada palabra principal con inicial mayúscula, ej.: *Foco del Estudio y Magnitud del Problema*).
 - Tablas: solo líneas horizontales, sin negritas ni sombreado, TNR 9-12. No cortar entre páginas (si es inevitable, repetir encabezado).
 - Debajo: "Nota." (cursiva) y luego la fuente: "Adaptado de Título, por Autor, año (url)" o "Tomado de ...". NUNCA escribir "Elaboración propia": si es propia, no lleva nota de fuente.
 - Toda tabla/figura se cita en el texto (ver Tabla 8) y va en las listas, incluidas las de apéndices; las fuentes citadas van en Referencias.
