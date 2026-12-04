@@ -6,7 +6,7 @@ Fuente: `CENTRUM_Manual_basico_de_estilo.pdf` (APA CENTRUM). Aplicar siempre a T
 - A4, márgenes 2.54 cm, Times New Roman 12, interlineado doble, sin espacio antes/después de párrafos.
 - Número de página arriba a la derecha. Portada cuenta pero no se muestra; luego "ii" (romano); desde el capítulo 1, arábigo.
 - Cada encabezado de nivel 1 empieza en página nueva. Niveles 1 (centrado, negrita), 2 (izquierda, negrita), 3 (izquierda, negrita cursiva). Nunca un solo subtítulo bajo un nivel.
-- Orden TAF: portada, Resumen Ejecutivo (sin Abstract; Abstract solo en tesis), Tabla de Contenidos, Lista de Tablas, Lista de Figuras, capítulos, Referencias, Apéndices.
+- Orden TAF: portada, Resumen Ejecutivo, Abstract (el manual lo pide solo en tesis, pero el usuario lo quiere también en el TAF), Tabla de Contenidos, Lista de Ilustraciones (única; reemplaza Lista de Tablas y Lista de Figuras), capítulos, Referencias, Apéndices.
 - Portada TAF: PUCP / Escuela de Posgrado / logo / título / CURSO / PRESENTADO POR / PROFESOR / Surco, mes año.
 - Párrafos con sangría y mínimo cuatro oraciones; lenguaje formal, sin primera persona; sin negritas salvo títulos; números menores a 10 en letras.
 
@@ -16,3 +16,6 @@ Fuente: `CENTRUM_Manual_basico_de_estilo.pdf` (APA CENTRUM). Aplicar siempre a T
 - Debajo: "Nota." (cursiva) y luego la fuente: "Adaptado de Título, por Autor, año (url)" o "Tomado de ...". NUNCA escribir "Elaboración propia": si es propia, no lleva nota de fuente.
 - Toda tabla/figura se cita en el texto (ver Tabla 8) y va en las listas, incluidas las de apéndices; las fuentes citadas van en Referencias.
 - Apéndices: "Apéndice A: Título" centrado y en negrita, cada uno en página nueva, con llamado en el texto (ver Apéndice A). Tablas y figuras con la letra: Tabla A1, Figura B2.
+
+## Campos de Word (menú Referencias)
+- Títulos de tablas y figuras: campos SEQ (Tabla / Figura; apéndices con `\r 1`), un párrafo con marcador `_Ref_Tabla_N`; menciones en el texto: campos REF con `\h`; Tabla de Contenidos: campo TOC; Lista de Ilustraciones: dos campos TOC `\c "Tabla"` y `\c "Figura"`. El usuario actualiza con F9.
