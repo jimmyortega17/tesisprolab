@@ -29,3 +29,7 @@ Fuente: `CENTRUM_Manual_basico_de_estilo.pdf` (APA CENTRUM). Aplicar siempre a T
 - Solo existen estos apéndices: A Lienzo Dos Dimensiones; B Perfil de Usuario (meta usuario y entrevistas); C Mapa de Experiencia; D Lienzo 6x6; E Matriz de Costo e Impacto; F Lienzo Blanco de Relevancia; G Lienzo de Propuesta de Valor; H Evolución del Prototipo; I Lienzo del Modelo de Negocio; J Supuestos y Sensibilidad Financiera. No crear otros.
 - Cap. I lleva en el cuerpo la maqueta del problema (Figura 1, diapositiva 2 del grupo). 4.2 Desarrollo de la Narrativa = Design Thinking con subtítulos 4.2.1 Empatizar, 4.2.2 Definir, 4.2.3 Idear, 4.2.4 Prototipar, 4.2.5 Evaluar (el Lienzo Blanco de Relevancia se cita en 4.2.5).
 - En MIA no se formulan hipótesis. No agregar secciones, tablas ni subtítulos que no estén en los modelos MIA/ProLab.
+
+## Sección 4.3 y trabajo sobre el archivo del usuario
+- 4.3 Carácter Innovador: se aplica el Manual de Oslo 2018 (OCDE y Eurostat, 2018: innovación de producto y de procesos de negocio; actividad de innovación vs. innovación implementada) y se buscan patentes similares (Patent Public Search / Google Patents) con una tabla comparativa en el cuerpo (modelo Pacarán). Las patentes se citan por número como antecedentes; no se afirma su estado legal ni libertad de operación sin verificar. No crear apéndices nuevos.
+- Cuando el usuario sube su propio .docx (p. ej. Kutipuy_TAF_MIA_Grupo7_4.docx), editar ESE archivo en su lugar y conservar sus cambios; no regenerar desde el script.
