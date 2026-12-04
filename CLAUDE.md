@@ -19,3 +19,8 @@ Fuente: `CENTRUM_Manual_basico_de_estilo.pdf` (APA CENTRUM). Aplicar siempre a T
 
 ## Campos de Word (menú Referencias)
 - Títulos de tablas y figuras: campos SEQ (Tabla / Figura; apéndices con `\r 1`), un párrafo con marcador `_Ref_Tabla_N`; menciones en el texto: campos REF con `\h`; Tabla de Contenidos: campo TOC; Lista de Ilustraciones: dos campos TOC `\c "Tabla"` y `\c "Figura"`. El usuario actualiza con F9.
+
+## Estructura del TAF (modelo: mindschool_v12_tablas_a_apendices.docx, versión MIA)
+- Seguir EXACTAMENTE los títulos de capítulos y subtítulos del modelo ProLab/MindSchool; no inventar subtítulos (no hay 3.4 ni tablas de componentes en 4.1). Cap. II incluye Cinco Fuerzas de Porter; 3.2 Mapa de Experiencia con Momentos Positivos / Negativos / Momento de Mayor Dolor; 4.1 = Lienzo 6x6, Costo vs. Impacto, construcción iterativa, iteraciones.
+- Lienzos, figuras y casi todas las tablas van en Apéndices, con llamado en el cuerpo: «El detalle de «X» se presenta en el Apéndice N.»
+- Los lienzos e imágenes que el grupo ya entregó (pptx de Kutipuy, blanco de relevancia, meta usuario) NO se modifican; solo se crean los que faltan (dos dimensiones, mapa de experiencia, 6x6, costo-impacto) con el formato de Lienzos_-_Consultora_de_empresas.pptx.
