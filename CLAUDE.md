@@ -36,3 +36,7 @@ Fuente: `CENTRUM_Manual_basico_de_estilo.pdf` (APA CENTRUM). Aplicar siempre a T
 - Horizonte financiero: todas las tesis modelo proyectan a cinco años (Pacarán: 2027-2031 sin valor de continuidad). El análisis de Kutipuy es a 5 años; los años 4 y 5 extienden los supuestos del grupo y deben declararse como tales.
 - Modelo financiero: seguir la estructura de los excels de las tesis modelo (Modelo_Financiero_Pacaran_Trail_Fest): estado de resultados, FCL, FCA, WACC, COK, VAN económico y financiero (FCA al COK), TIR, recuperación del FCA, relación beneficio/costo. No presentar solo flujo operativo.
 - Lienzos que faltan: usar la plantilla Lienzos_-_Consultora_de_empresas.pptx (editar sus diapositivas), no redibujarlos. La maqueta del problema (Figura 1) es la diapositiva 2 completa del pptx del grupo.
+
+## Títulos según la guía del curso (Sílabo, Anexo B2)
+- Solo son títulos de nivel 1 y 2 los de la guía: Cap. I a V (2.1–2.2, 3.1–3.3, 4.1–4.5, 5.1–5.4), Conclusiones, Referencias, Apéndices. Todo título de nivel 3 que no exista en la guía pasa a nivel 4 (estilo Título 4: sangría 1.27 cm, negrita cursiva) y NO aparece en la Tabla de Contenidos (campo TOC `\o "1-2"`).
+- Marcadores de referencias cruzadas: usar nombres `_Ref` + dígitos (Word borra los `_Ref_Texto`).
