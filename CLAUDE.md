@@ -38,5 +38,5 @@ Fuente: `CENTRUM_Manual_basico_de_estilo.pdf` (APA CENTRUM). Aplicar siempre a T
 - Lienzos que faltan: usar la plantilla Lienzos_-_Consultora_de_empresas.pptx (editar sus diapositivas), no redibujarlos. La maqueta del problema (Figura 1) es la diapositiva 2 completa del pptx del grupo.
 
 ## Títulos según la guía del curso (Sílabo, Anexo B2)
-- Solo son títulos de nivel 1 y 2 los de la guía: Cap. I a V (2.1–2.2, 3.1–3.3, 4.1–4.5, 5.1–5.4), Conclusiones, Referencias, Apéndices. Todo título de nivel 3 que no exista en la guía pasa a nivel 4 (estilo Título 4: sangría 1.27 cm, negrita cursiva) y NO aparece en la Tabla de Contenidos (campo TOC `\o "1-2"`).
+- Solo son títulos de nivel 1 y 2 los de la guía: Cap. I a V (2.1–2.2, 3.1–3.3, 4.1–4.5, 5.1–5.4), Conclusiones, Referencias, Apéndices. Todo título de nivel 3 que no exista en la guía pasa a nivel 4 (estilo Título 4: sangría 1.27 cm, negrita cursiva, SIN numeración) y NO aparece en la Tabla de Contenidos (campo TOC `\o "1-2"`).
 - Marcadores de referencias cruzadas: usar nombres `_Ref` + dígitos (Word borra los `_Ref_Texto`).
