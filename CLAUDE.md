@@ -41,3 +41,6 @@ Fuente: `CENTRUM_Manual_basico_de_estilo.pdf` (APA CENTRUM). Aplicar siempre a T
 - Solo son títulos de nivel 1 y 2 los de la guía: Cap. I a V (2.1–2.2, 3.1–3.3, 4.1–4.5, 5.1–5.4), Conclusiones, Referencias, Apéndices. Todo título de nivel 3 que no exista en la guía pasa a nivel 4 según el Manual CENTRUM (p. 6): sangría, negrita (sin cursiva), Mayúsculas y Minúsculas, con punto seguido y el texto continúa en la misma línea (título corrido), SIN numeración y SIN estilo de encabezado y NO aparece en la Tabla de Contenidos (campo TOC `\o "1-2"`).
 - Marcadores de referencias cruzadas: usar nombres `_Ref` + dígitos (Word borra los `_Ref_Texto`).
 - El Lienzo 6x6 y la Matriz de Costo/Impacto del grupo (Grupo_7_MIA.pptx, Grupo_7_MIA_balnco_relevancia.pptx) ya están entregados: se usan tal cual (Apéndices D y E, más el storyboard de A5 como Figura D3). Soluciones A1–A6; Quick Wins = A5 y A2. Nunca redibujarlos ni inventar otras ideas.
+
+## Extensión (Anexo B1 del sílabo)
+- El cuerpo del TAF (Capítulo I a Conclusiones) debe tener MÁXIMO 30 páginas; no cuentan portada, resumen ejecutivo, tabla de contenidos, referencias ni apéndices. Se cumple sintetizando texto y llevando tablas (p. ej. flujo de caja y resultados económicos = Tablas J4 y J5) al Apéndice J, con llamado en el texto. Meta: ≤ 29 páginas en LibreOffice para dejar margen frente a Word.
