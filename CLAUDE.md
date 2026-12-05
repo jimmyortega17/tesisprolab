@@ -45,3 +45,8 @@ Fuente: `CENTRUM_Manual_basico_de_estilo.pdf` (APA CENTRUM). Aplicar siempre a T
 ## Extensión (Anexo B1 del sílabo)
 - El cuerpo del TAF (Capítulo I a Conclusiones) debe tener MÁXIMO 30 páginas; no cuentan portada, resumen ejecutivo, tabla de contenidos, referencias ni apéndices. Se cumple sintetizando texto y llevando tablas (p. ej. flujo de caja y resultados económicos = Tablas J4 y J5) al Apéndice J, con llamado en el texto. Meta: ≤ 29 páginas en LibreOffice para dejar margen frente a Word.
 - La Maqueta del Problema (escena LEGO hecha en LeoCAD, entregada por el usuario) es la Figura A2 del Apéndice A («Lienzo Dos Dimensiones y Maqueta del Problema», como pide la guía del Cap. I) y se invoca en 1.2. La Figura 1 del Cap. I es el resumen visual (diapositiva 2) y NO se llama maqueta.
+
+## Referencias (40)
+- La lista de Referencias debe tener EXACTAMENTE 40 entradas APA, todas citadas en el texto (competidores, patentes, lienzos/metodologías y parte financiera). Incluye la pista del usuario (Akin, Betti, Bias y Mayhew, Bland y Osterwalder, Brown, Christensen 2007, Damodaran, Hubbard, Ismail, Layard y Glaister, Krug, MEF 2015, ONU 2021, Osterwalder 2020, Ross, Six Sigma, Tullis, Upward, Van den Broeck, Palao); se excluyeron MIT carbono, MEF 2021 y OIT (no aplican a Kutipuy).
+- Patentes citadas: US 2018/0300818 (Kabdebon et al.), US 9,984,251 (Wells Fargo, gestión de perfiles; no es de mentoría), US 10,217,070 (Dill), US 10,068,194. US 10,346,803 no se pudo verificar y se retiró. No afirmar contenido de una patente sin verificarlo.
+- Bumeran/Computrabajo permiten buscar por jornada (medio tiempo); no afirmar que no filtran por horarios.
