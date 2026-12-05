@@ -44,3 +44,4 @@ Fuente: `CENTRUM_Manual_basico_de_estilo.pdf` (APA CENTRUM). Aplicar siempre a T
 
 ## Extensión (Anexo B1 del sílabo)
 - El cuerpo del TAF (Capítulo I a Conclusiones) debe tener MÁXIMO 30 páginas; no cuentan portada, resumen ejecutivo, tabla de contenidos, referencias ni apéndices. Se cumple sintetizando texto y llevando tablas (p. ej. flujo de caja y resultados económicos = Tablas J4 y J5) al Apéndice J, con llamado en el texto. Meta: ≤ 29 páginas en LibreOffice para dejar margen frente a Word.
+- La Maqueta del Problema (escena LEGO hecha en LeoCAD, entregada por el usuario) es la Figura A2 del Apéndice A («Lienzo Dos Dimensiones y Maqueta del Problema», como pide la guía del Cap. I) y se invoca en 1.2. La Figura 1 del Cap. I es el resumen visual (diapositiva 2) y NO se llama maqueta.
