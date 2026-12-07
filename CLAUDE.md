@@ -53,3 +53,6 @@ Fuente: `CENTRUM_Manual_basico_de_estilo.pdf` (APA CENTRUM). Aplicar siempre a T
 
 ## Decisión del usuario sobre advertencias
 - El usuario pidió borrar del TAF las frases de advertencia u opinión del asistente (demanda no observada, supuestos por validar, prototipo sin piloto, búsqueda de patentes exploratoria / no verificada, nota sobre Camila fuera del rango, actividad vs. innovación implementada). No reintroducirlas. Esto reemplaza la regla anterior de declarar el estado legal de las patentes.
+
+## Estilo de redacción (pedido del usuario)
+- Todo texto nuevo para el TAF debe sonar natural y humano, no a plantilla de IA: oraciones de largo variado, vocabulario concreto y cotidiano dentro del registro académico, sin muletillas ("cabe destacar", "en conjunto", "de modo que" repetidos), sin listas de tres elementos por costumbre, sin cierres que repitan lo dicho. Mantener las reglas CENTRUM (formal, sin primera persona, mínimo cuatro oraciones por párrafo).
