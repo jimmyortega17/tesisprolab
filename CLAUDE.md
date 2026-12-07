@@ -56,3 +56,6 @@ Fuente: `CENTRUM_Manual_basico_de_estilo.pdf` (APA CENTRUM). Aplicar siempre a T
 
 ## Estilo de redacción (pedido del usuario)
 - Todo texto nuevo para el TAF debe sonar natural y humano, no a plantilla de IA: oraciones de largo variado, vocabulario concreto y cotidiano dentro del registro académico, sin muletillas ("cabe destacar", "en conjunto", "de modo que" repetidos), sin listas de tres elementos por costumbre, sin cierres que repitan lo dicho. Mantener las reglas CENTRUM (formal, sin primera persona, mínimo cuatro oraciones por párrafo).
+
+## Prohibido al redactar (lista de Patrones_de_escritura_IA.md)
+- No usar: énfasis en «importancia/legado/tendencias», lenguaje promocional, «vibrante/rico/tapiz/panorama/pivotal/subrayar», «sirve como / se erige como» en lugar de «es», tríadas por costumbre, «no solo… sino…», colas con gerundio de significado, rayas largas (—), muletillas Además/Asimismo/Furthermore, negritas dentro de párrafos (salvo títulos corridos de nivel 4 que exige CENTRUM), conclusiones que repiten, comillas curvas innecesarias, frases de chatbot y avisos de fecha de corte. Variar el largo de las oraciones y citar fuentes concretas en vez de «los expertos dicen».
