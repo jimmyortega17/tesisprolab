@@ -36,6 +36,14 @@ Fuente: Wikipedia, «Signs of AI writing» (https://en.wikipedia.org/wiki/Wikipe
 23. Avisos de fecha de corte de conocimiento («hasta mi última actualización…»).
 24. Hedges especulativos del tipo «no está públicamente documentado».
 
+## Añadidos desde la lista que enviaste (Wikipedia y The Decoder)
+25. Frases solemnes para inflar la importancia del tema.
+26. Lenguaje de folleto: «rica herencia», «sin igual».
+27. Cierres tipo «en resumen», «en definitiva», «en síntesis».
+28. Paralelismo «no es X, es Y».
+29. Frases de relleno: «cabe destacar», «hoy en día».
+30. Tono robot: neutro, perfecto y sin opinión. (Ojo: en el TAF pediste quitar las advertencias y opiniones mías; esto se resuelve con precisión y datos concretos, no agregando opiniones.)
+
 ## Fuentes consultadas
 - https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing
 - https://en.wikipedia.org/wiki/Wikipedia:AILEGACY
