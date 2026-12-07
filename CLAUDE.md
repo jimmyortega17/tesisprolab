@@ -50,3 +50,6 @@ Fuente: `CENTRUM_Manual_basico_de_estilo.pdf` (APA CENTRUM). Aplicar siempre a T
 - La lista de Referencias debe tener EXACTAMENTE 40 entradas APA, todas citadas en el texto (competidores, patentes, lienzos/metodologías y parte financiera). Incluye la pista del usuario (Akin, Betti, Bias y Mayhew, Bland y Osterwalder, Brown, Christensen 2007, Damodaran, Hubbard, Ismail, Layard y Glaister, Krug, MEF 2015, ONU 2021, Osterwalder 2020, Ross, Six Sigma, Tullis, Upward, Van den Broeck, Palao); se excluyeron MIT carbono, MEF 2021 y OIT (no aplican a Kutipuy).
 - Patentes citadas: US 2018/0300818 (Kabdebon et al.), US 9,984,251 (Wells Fargo, gestión de perfiles; no es de mentoría), US 10,217,070 (Dill), US 10,068,194. US 10,346,803 no se pudo verificar y se retiró. No afirmar contenido de una patente sin verificarlo.
 - Bumeran/Computrabajo permiten buscar por jornada (medio tiempo); no afirmar que no filtran por horarios.
+
+## Decisión del usuario sobre advertencias
+- El usuario pidió borrar del TAF las frases de advertencia u opinión del asistente (demanda no observada, supuestos por validar, prototipo sin piloto, búsqueda de patentes exploratoria / no verificada, nota sobre Camila fuera del rango, actividad vs. innovación implementada). No reintroducirlas. Esto reemplaza la regla anterior de declarar el estado legal de las patentes.
