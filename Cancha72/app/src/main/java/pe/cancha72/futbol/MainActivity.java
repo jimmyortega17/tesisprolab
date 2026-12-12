@@ -1,6 +1,8 @@
 package pe.cancha72.futbol;
 
 import android.app.*;
+import android.content.Intent;
+import android.net.Uri;
 import android.os.*;
 import android.graphics.*;
 import android.graphics.drawable.*;
@@ -22,6 +24,7 @@ public class MainActivity extends Activity {
     LocalDate base;
     ExecutorService executor=Executors.newSingleThreadExecutor();
     boolean busy;
+    Billing billing;
     int dp(int n){return Math.round(n*getResources().getDisplayMetrics().density);}
     void bg(View v,int color){
         GradientDrawable g=new GradientDrawable();g.setColor(color);g.setCornerRadius(dp(15));v.setBackground(g);
@@ -63,9 +66,10 @@ public class MainActivity extends Activity {
         status=text(root,"",13,gray);
         list=box(root,false);
         update=button(root,"Actualizar partidos",this::load);
+        button(root,"Plan Premium",this::plans);
         button(root,"Simular un partido",this::simulate);
         button(root,"Método y privacidad",()->new AlertDialog.Builder(this).setTitle("Cómo funciona").setMessage(
-          "Usamos hasta ocho partidos finalizados en los últimos 90 días según el calendario disponible de ESPN. Mínimo tres por equipo. Para cada promedio de goles se agregan dos partidos teóricos de 1,3 goles. Se combina el ataque propio con la defensa rival y se multiplica por 1,10 para el local y 0,90 para la visita, salvo sede neutral. Dos distribuciones de Poisson estiman el marcador y las probabilidades. El marcador individual puede diferir del resultado más probable. No se consideran lesiones ni cambios de alineación. Modelo experimental.\n\nLa app guarda la liga y la última agenda en el teléfono. Consulta ESPN directamente al abrir, actualizar y en segundo plano. ESPN recibe la IP, liga, fechas y equipos solicitados. Las simulaciones son locales. Puedes borrar los datos en Ajustes de Android.").setPositiveButton("Cerrar",null).show());
+          "Usamos hasta ocho partidos finalizados en los últimos 90 días según el calendario disponible de ESPN. Mínimo tres por equipo. Para cada promedio de goles se agregan dos partidos teóricos de 1,3 goles. Se combina el ataque propio con la defensa rival y se multiplica por 1,10 para el local y 0,90 para la visita, salvo sede neutral. Dos distribuciones de Poisson estiman el marcador y las probabilidades. El marcador individual puede diferir del resultado más probable. No se consideran lesiones ni cambios de alineación. Modelo experimental.\n\nLa app guarda la liga y la última agenda en el teléfono. Consulta ESPN directamente al abrir, actualizar y en segundo plano. ESPN recibe la IP, liga, fechas y equipos solicitados. Las compras se gestionan con Google Play; la app guarda solo si tu suscripción está activa. Las simulaciones son locales. Puedes borrar los datos en Ajustes de Android.").setPositiveButton("Cerrar",null).show());
         text(root,"Datos de ESPN · Estimaciones sin garantía de acierto.",13,gray);
         selector.setOnItemSelectedListener(new AdapterView.OnItemSelectedListener(){
             public void onNothingSelected(AdapterView<?> p){}
@@ -75,11 +79,12 @@ public class MainActivity extends Activity {
                 load(false);
             }
         });
+        billing=new Billing(this,()->runOnUiThread(()->{if(!isDestroyed())render(warning);}));
         Daily.schedule(this);load(false);
     }
     protected void onSaveInstanceState(Bundle b){b.putInt("offset",offset);super.onSaveInstanceState(b);}
     protected void onResume(){super.onResume();if(!today().equals(base))load(false);}
-    protected void onDestroy(){executor.shutdownNow();super.onDestroy();}
+    protected void onDestroy(){executor.shutdownNow();if(billing!=null)billing.close();super.onDestroy();}
     void load(){load(true);}
     void load(boolean force){
         base=today();
@@ -100,10 +105,14 @@ public class MainActivity extends Activity {
     String warning="";
     void render(String notice){
         warning=notice;
+        boolean premium=Billing.premium(this);
+        if(!premium)offset=1;
         days.removeAllViews();list.removeAllViews();
         for(int i=1;i<=3;i++){
             int n=i;
-            Button b=button(days,i==1?"Mañana":base.plusDays(i).format(DateTimeFormatter.ofPattern("EEE dd",new Locale("es","PE"))),()->{offset=n;render(warning);});
+            String label=i==1?"Mañana":base.plusDays(i).format(DateTimeFormatter.ofPattern("EEE dd",new Locale("es","PE")));
+            if(i>1&&!premium)label+="\nPremium";
+            Button b=button(days,label,()->{if(n>1&&!Billing.premium(this)){plans();return;}offset=n;render(warning);});
             if(offset==i){bg(b,mint);b.setTextColor(green);}
         }
         String prefix=busy?"Consultando…  ":notice;
@@ -136,6 +145,25 @@ public class MainActivity extends Activity {
             }
             if(count==0)text(list,"No hay partidos programados en la agenda consultada.",15,gray);
         }catch(Exception e){status.setText(prefix+"Sin agenda guardada.");}
+    }
+    void plans(){
+        boolean premium=Billing.premium(this);
+        AlertDialog.Builder d=new AlertDialog.Builder(this).setTitle("Cancha 72 Premium");
+        if(premium){
+            d.setMessage("Tu suscripción Premium está activa: ves los pronósticos de los tres días siguientes. Puedes cancelarla en Google Play.")
+             .setPositiveButton("Administrar",(x,y)->startActivity(new Intent(Intent.ACTION_VIEW,Uri.parse("https://play.google.com/store/account/subscriptions"))))
+             .setNegativeButton("Cerrar",null);
+        }else{
+            String m=billing.price(Billing.MONTHLY),a=billing.price(Billing.YEARLY);
+            d.setMessage("Gratis: pronósticos de mañana.\nPremium: los tres días siguientes.\n\nSe renueva automáticamente y puedes cancelar cuando quieras en Google Play. Los pronósticos son estimaciones sin garantía de acierto.")
+             .setPositiveButton("Mensual · "+(m==null?"no disponible":m),(x,y)->start(Billing.MONTHLY))
+             .setNegativeButton("Anual · "+(a==null?"no disponible":a),(x,y)->start(Billing.YEARLY))
+             .setNeutralButton("Restaurar",(x,y)->billing.restore());
+        }
+        d.show();
+    }
+    void start(String id){
+        if(!billing.buy(this,id))Toast.makeText(this,"Los planes no están disponibles por ahora.",Toast.LENGTH_LONG).show();
     }
     String summary(int[] r){
         return "Marcador estimado   "+r[3]+" – "+r[4]+"\nLocal "+r[0]+"%   ·   Empate "+r[1]+"%   ·   Visita "+r[2]+"%";
