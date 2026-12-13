@@ -55,7 +55,7 @@ public class MainActivity extends Activity {
         root=new LinearLayout(this);root.setOrientation(1);root.setPadding(dp(14),dp(12),dp(14),dp(18));
         scroll.addView(root);setContentView(scroll);
         LinearLayout hero=box(root,false);bg(hero,green);hero.setPadding(dp(12),dp(15),dp(12),dp(15));
-        text(hero,"CANCHA  72     /     FÚTBOL",15,mint);
+        text(hero,"SCOREBET     /     FÚTBOL",15,mint);
         text(hero,"Pronósticos de partidos",25,white);
         text(hero,"Próximos tres días  ·  Hora de Lima",14,white);
         text(root,"Competición",14,gray);
@@ -148,7 +148,7 @@ public class MainActivity extends Activity {
     }
     void plans(){
         boolean premium=Billing.premium(this);
-        AlertDialog.Builder d=new AlertDialog.Builder(this).setTitle("Cancha 72 Premium");
+        AlertDialog.Builder d=new AlertDialog.Builder(this).setTitle("ScoreBet Premium");
         if(premium){
             d.setMessage("Tu suscripción Premium está activa: ves los pronósticos de los tres días siguientes. Puedes cancelarla en Google Play.")
              .setPositiveButton("Administrar",(x,y)->startActivity(new Intent(Intent.ACTION_VIEW,Uri.parse("https://play.google.com/store/account/subscriptions"))))

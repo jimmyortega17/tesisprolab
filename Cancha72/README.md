@@ -1,4 +1,4 @@
-# Cancha 72 para Android · 1.0
+# ScoreBet para Android · 1.1
 
 Proyecto Android nativo en Java 17. Abre la carpeta Cancha72 que contiene settings.gradle en Android Studio compatible con AGP 8.13.2. Configura JDK 17, Android SDK 36 y acceso a internet para la primera sincronización. Gradle Wrapper 8.13 incluido. Ejecuta Run en Android 8.0 o posterior.
 
