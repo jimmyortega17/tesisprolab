@@ -1,0 +1,78 @@
+// BORRADOR. No se ha probado con el emulador de Firebase.
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function signedIn() { return request.auth != null; }
+    function isOwner(uid) { return signedIn() && request.auth.uid == uid; }
+    function entitlement() {
+      return get(/databases/$(database)/documents/entitlements/$(request.auth.uid)).data;
+    }
+    function hasEntitlement() {
+      return signedIn() && exists(/databases/$(database)/documents/entitlements/$(request.auth.uid));
+    }
+    function premium() {
+      return hasEntitlement() && entitlement().premiumUntil > request.time;
+    }
+
+    match /users/{uid} {
+      allow read: if isOwner(uid);
+      allow create: if isOwner(uid)
+        && request.resource.data.keys().hasOnly(['username','country','locale','createdAt',
+             'lastSeenAt','ageConfirmedAt','termsVersion','termsAcceptedAt','privacyVersion',
+             'notifications','fcmToken'])
+        && request.resource.data.createdAt == request.time;
+      allow update: if isOwner(uid)
+        && request.resource.data.diff(resource.data).affectedKeys()
+             .hasOnly(['username','country','locale','lastSeenAt','notifications','fcmToken']);
+      allow delete: if isOwner(uid);
+
+      match /views/{predictionId} {
+        allow read, delete: if isOwner(uid);
+        allow create: if isOwner(uid)
+          && request.resource.data.keys().hasOnly(['viewedAt'])
+          && request.resource.data.viewedAt == request.time
+          && request.time < get(/databases/$(database)/documents/predictions/$(predictionId)).data.kickoffAt;
+        allow update: if false;
+      }
+      match /stats/{doc} {
+        allow read: if isOwner(uid);
+        allow write: if false;
+      }
+      match /messageState/{messageId} {
+        allow read, write: if isOwner(uid);
+      }
+    }
+
+    // Reserva de nombre de usuario. Si el documento existe y es de otro, la lectura se niega.
+    match /usernames/{name} {
+      allow get: if signedIn() && (resource == null || resource.data.uid == request.auth.uid);
+      allow create: if signedIn() && request.resource.data.uid == request.auth.uid
+        && request.resource.data.keys().hasOnly(['uid','createdAt']);
+      allow delete: if signedIn() && resource.data.uid == request.auth.uid;
+      allow update, list: if false;
+    }
+
+    match /predictions/{id} {
+      allow read: if signedIn() && (resource.data.tier == 'free' || premium());
+      allow write: if false;
+    }
+    match /outcomes/{id}      { allow read: if signedIn(); allow write: if false; }
+    match /stats/{doc}        { allow read: if signedIn(); allow write: if false; }
+    match /messages/{id}      { allow read: if signedIn(); allow write: if false; }
+    match /entitlements/{uid} { allow read: if isOwner(uid); allow write: if false; }
+    match /purchases/{id}     { allow read: if signedIn() && resource.data.uid == request.auth.uid; allow write: if false; }
+
+    match /dailyPicks/{date} {
+      allow read: if hasEntitlement() && entitlement().unlockedDates.hasAny([date]);
+      allow write: if false;
+    }
+
+    match /support/{id} {
+      allow create: if signedIn() && request.resource.data.uid == request.auth.uid
+        && request.resource.data.keys().hasOnly(['uid','subject','body','createdAt']);
+      allow read: if signedIn() && resource.data.uid == request.auth.uid;
+      allow update, delete: if false;
+    }
+  }
+}
